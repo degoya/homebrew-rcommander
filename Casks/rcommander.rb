@@ -3,15 +3,15 @@
 # Casks/rcommander.rb, and replaced by the release workflow with every release: change the
 # template, not this file. Linux has the formula (Formula/rcommander.rb); casks are macOS only.
 cask "rcommander" do
-  version "0.40.0"
+  version "0.41.0"
 
   on_arm do
-    url "https://github.com/degoya/rCommander/releases/download/v0.40.0/rcommander-0.40.0-macos-aarch64.zip"
-    sha256 "6ebac1de7b3485f348304dfdbec1c16a74c0155780040647ea84dcaeaf1359be"
+    url "https://github.com/degoya/rCommander/releases/download/v0.41.0/rcommander-0.41.0-macos-aarch64.zip"
+    sha256 "2ab18fa5c16d8ac3678cf43e58eef7fd09d948fe38e92eee64c96489c9038d50"
   end
   on_intel do
-    url "https://github.com/degoya/rCommander/releases/download/v0.40.0/rcommander-0.40.0-macos-x86_64.zip"
-    sha256 "5955b0d30ff38a01ff4372af307664ad7bf9db9af228c36b30889634ccd427c4"
+    url "https://github.com/degoya/rCommander/releases/download/v0.41.0/rcommander-0.41.0-macos-x86_64.zip"
+    sha256 "dabc131ba34522b18a195bea7e835da286c7213e88e17be8abc5a5acdc7b1661"
   end
 
   name "rCommander"
@@ -23,7 +23,7 @@ cask "rcommander" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "rCommander.app"
   binary "#{appdir}/rCommander.app/Contents/MacOS/rcommander"
