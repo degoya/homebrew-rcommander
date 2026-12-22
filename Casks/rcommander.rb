@@ -3,15 +3,15 @@
 # Casks/rcommander.rb, and replaced by the release workflow with every release: change the
 # template, not this file. Linux has the formula (Formula/rcommander.rb); casks are macOS only.
 cask "rcommander" do
-  version "0.43.0"
+  version "0.44.0"
 
   on_arm do
-    url "https://github.com/degoya/rCommander/releases/download/v0.43.0/rcommander-0.43.0-macos-aarch64.zip"
-    sha256 "a35df5c6d10840bbf7f23491d267222d3bab5d841fed49cc4c5d82e24c6447d1"
+    url "https://github.com/degoya/rCommander/releases/download/v0.44.0/rcommander-0.44.0-macos-aarch64.zip"
+    sha256 "508ddb1175401780b287c6e978f92679630a05d6f465906eb10194cdf681e59f"
   end
   on_intel do
-    url "https://github.com/degoya/rCommander/releases/download/v0.43.0/rcommander-0.43.0-macos-x86_64.zip"
-    sha256 "7c92da0476d9ff2a776876a3675802e0c818985c813bad449164ae70da1108fe"
+    url "https://github.com/degoya/rCommander/releases/download/v0.44.0/rcommander-0.44.0-macos-x86_64.zip"
+    sha256 "7df27bfbcac87c6138c7ba24d6f3aa76e7281ff0c38740b1eaeaca76470c87ec"
   end
 
   name "rCommander"
