@@ -5,7 +5,7 @@
 class Rcommander < Formula
   desc "Two-panel file manager with terminals, SSH and SFTP"
   homepage "https://rcommander.net"
-  version "0.51.0"
+  version "0.52.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -15,12 +15,12 @@ class Rcommander < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/degoya/rCommander/releases/download/v0.51.0/rcommander-0.51.0-linux-arm64.tar.gz"
-      sha256 "081ade3b4eb575ead17a5f2f09b6755b5b468ed0b6e0b1ea6a3542228c0dee84"
+      url "https://github.com/degoya/rCommander/releases/download/v0.52.0/rcommander-0.52.0-linux-arm64.tar.gz"
+      sha256 "ec1668481f1c3e72ad12caf5416e5e1b8524b7eeafa117d41260f8bf42650f59"
     end
     on_intel do
-      url "https://github.com/degoya/rCommander/releases/download/v0.51.0/rcommander-0.51.0-linux-x64.tar.gz"
-      sha256 "f9a2f824a40cccbd13b6754ffe840eb94a387ac132d15022ba96244efe65b5a2"
+      url "https://github.com/degoya/rCommander/releases/download/v0.52.0/rcommander-0.52.0-linux-x64.tar.gz"
+      sha256 "ff9298f27fa31f165a9fb41d8579485263e83bdb299ca534e1339a998d595e5b"
     end
   end
 
